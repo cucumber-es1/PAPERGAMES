@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paper Games - Download Free & Official Games</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            <img
+                src="./images/logo.png"
+                alt="PaperGames"
+                class="brand-logo"
+            >
+        </a>
+
+        <nav class="navigation">
+            <a href="#home">Home</a>
+            <a href="#popular">Popular</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-label">OFFICIAL GAME DIRECTORY</span>
+
+                <h1>
+                    Discover & Download
+                    <span>Your Next Game</span>
+                </h1>
+
+                <p>
+                    Explore game details, system requirements, community comments, and download links.
+                </p>
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search for games..."
+                    >
+
+                    <button id="searchButton">Search</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GAME DETAILS -->
+        <section class="game-details hidden" id="gameDetails">
+
+            <div class="details-header">
+
+                <span class="details-badge" id="detailCategory">
+                    Category
+                </span>
+
+                <button type="button" id="closeDetails">
+                    ✕ Close
+                </button>
+
+            </div>
+
+            <div class="details-body">
+
+                <div class="details-cover" id="detailCover">
+                    🎮
+                </div>
+
+                <div class="details-info">
+
+                    <h2 id="detailTitle">Game Title</h2>
+
+                    <div class="details-meta">
+                        <span id="detailPlatform">PC</span>
+                        <span id="detailSize">Size: N/A</span>
+                    </div>
+
+                    <p id="detailDescription">
+                        Game description goes here.
+                    </p>
+
+                    <a
+                        id="detailDownloadBtn"
+                        class="download-btn"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        ⬇ Download Game
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- SYSTEM REQUIREMENTS -->
+            <div class="requirements-section" id="requirementsSection">
+
+                <h3>System Requirements</h3>
+
+                <div class="requirements-grid">
+
+                    <div class="req-box">
+
+                        <h4>Minimum Requirements</h4>
+
+                        <ul id="minReqList"></ul>
+
+                    </div>
+
+                    <div class="req-box recommended">
+
+                        <h4>Recommended Requirements</h4>
+
+                        <ul id="recReqList"></ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- COMMENTS -->
+            <div class="comments-section">
+
+                <h3>
+                    Community Comments (
+                    <span id="commentsCount">0</span>
+                    )
+                </h3>
+
+                <form class="comment-form" id="commentForm">
+
+                    <input
+                        type="text"
+                        id="commentAuthor"
+                        placeholder="Your name..."
+                        maxlength="40"
+                        required
+                    >
+
+                    <textarea
+                        id="commentText"
+                        rows="3"
+                        placeholder="Write your review or comment about this game..."
+                        maxlength="500"
+                        required
+                    ></textarea>
+
+                    <button type="submit">Post Comment</button>
+
+                </form>
+
+                <div class="comments-list" id="commentsList"></div>
+
+            </div>
+
+        </section>
+
+        <!-- POPULAR GAMES -->
+        <section class="section" id="popular">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Popular Games</h2>
+                    <p>Most downloaded games by players</p>
+                </div>
+
+                <a href="#categories">View All →</a>
+
+            </div>
+
+            <div class="games-grid" id="popularGames"></div>
+
+        </section>
+
+        <!-- NEW GAMES -->
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Recently Added</h2>
+                    <p>Latest games added to our directory</p>
+                </div>
+
+            </div>
+
+            <div class="games-grid" id="newGames"></div>
+
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Browse Categories</h2>
+                    <p>Find your favorite type of game</p>
+                </div>
+
+            </div>
+
+            <div class="categories-grid">
+
+                <button class="category-card" data-category="Shooter">
+                    🔫 <span>Shooter</span>
+                </button>
+
+                <button class="category-card" data-category="Action">
+                    ⚔️ <span>Action</span>
+                </button>
+
+                <button class="category-card" data-category="Racing">
+                    🏎️ <span>Racing</span>
+                </button>
+
+                <button class="category-card" data-category="Adventure">
+                    🧭 <span>Adventure</span>
+                </button>
+
+                <button class="category-card" data-category="Intelligence">
+                    🧠 <span>Intelligence</span>
+                </button>
+
+                <button class="category-card" data-category="Sports">
+                    ⚽ <span>Sports</span>
+                </button>
+
+                <button class="category-card" data-category="Simulator">
+                    🎮 <span>Simulator</span>
+                </button>
+
+                <button class="category-card" data-category="Horror">
+                    👻 <span>Horror</span>
+                </button>
+
+            </div>
+
+            <!-- ALL GAMES -->
+            <div class="section-header all-games-header">
+
+                <div>
+                    <h2 id="allGamesTitle">All Games</h2>
+
+                    <p>
+                        Click any game to view details, requirements, comments, and download link
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="games-grid" id="allGames"></div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="#home" class="logo footer-logo">
+
+            <img
+                src="./images/logo.png"
+                alt="PaperGames"
+                class="brand-logo"
+            >
+
+        </a>
+
+        <p>Your trusted directory for game downloads & specs.</p>
+
+        <p class="copyright">
+            © 2026 Paper Games. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
