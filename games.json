@@ -8119,6 +8119,1154 @@
           "storage": "25 GB"
         }
       }
+    },
+    {
+      "id": "casualties-unknown",
+      "name": "Casualties: Unknown",
+      "category": "Horror",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F79894bbe-6a4b-40b8-bd7b-c3811ffcdfa8%2F01a1d765-a4de-7a43-84d9-7fe05b70edf6%2Flibrary_capsule_2x.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Casualties: Unknown for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/casualties-unknown",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "playrooms",
+      "name": "Playrooms",
+      "category": "Horror",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2Fda7da11a-87bc-4b2b-bbad-1037032cccab%2F01a1ccba-356e-7602-84c0-27fde12c39c9%2Flibrary_capsule_2x.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Playrooms for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/playrooms",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "photomaly",
+      "name": "Photomaly",
+      "category": "Horror",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a1c771-01f8-778b-898c-d16d7d6985db%2F01a1c774-59e4-70cf-b983-317cd66f1b63%2Fbox-art.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Photomaly for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/photomaly",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "amenti",
+      "name": "Amenti",
+      "category": "Horror",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a186c0-6088-7181-984e-d5661dd04c1a%2F01a186c0-6088-77ad-a79d-904ff3a67e51%2Famenti.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Amenti for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/amenti",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "bendy-and-the-ink-machine",
+      "name": "Bendy and the Ink Machine",
+      "category": "Horror",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a16c1d-4cf0-7a39-8823-243adbcebc1c%2F01a16c1d-4cf0-7b5b-9aa7-dd3f8f02c933%2Fbendy-and-the-ink-machine.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Bendy and the Ink Machine for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/bendy-and-the-ink-machine",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "escape-simulator-2-apocalypse",
+      "name": "Escape Simulator 2: Apocalypse",
+      "category": "Simulator",
+      "icon": "🧠",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0b66fc1e-faaa-4749-a793-86b79e3495f7%2F01a2001b-1e15-7e93-8b1f-3203a319530d%2Fhero_capsule_2x.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Escape Simulator 2: Apocalypse for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/escape-simulator-2-apocalypse",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "cinema-manager-simulator",
+      "name": "Cinema Manager Simulator",
+      "category": "Simulator",
+      "icon": "🎮",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F2beb25ab-da0b-408a-b386-661b23cb03cb%2F01a1d71d-4169-74f4-a27c-04d7964982ab%2Flibrary_capsule_2x.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Cinema Manager Simulator for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/cinema-manager-simulator",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "city-car-driving-2-0",
+      "name": "City Car Driving 2.0",
+      "category": "Simulator",
+      "icon": "🎮",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a1b1ca-bba0-75ac-9a48-d2c226abcae6%2F01a1b208-1be0-7410-b070-41014a5714a0%2Fcoc8s0.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "City Car Driving 2.0 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/city-car-driving-2-0",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "the-sims-4",
+      "name": "The Sims 4",
+      "category": "Simulator",
+      "icon": "🎮",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a0d853-cdf0-79b7-b5af-30f7af6cadde%2F01a0d853-cdf0-70be-a0ee-1754bbb36d59%2Fthe-sims-4.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "The Sims 4 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/the-sims-4",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "powerwash-simulator",
+      "name": "PowerWash Simulator",
+      "category": "Simulator",
+      "icon": "🎮",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0195a887-2cd0-7675-9e06-5b4e2770fa4c%2F0195a887-2cd0-7302-a70d-ec805beb554c%2Fpowerwash-simulator.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "PowerWash Simulator for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/powerwash-simulator",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "pro-evolution-soccer-2010",
+      "name": "Pro Evolution Soccer 2010",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F018175ec-33d8-761b-b699-1388706e5712%2F018175ec-33d8-78c1-b030-26747f7f0c64%2Fpro-evolution-soccer-2010.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Pro Evolution Soccer 2010 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/pro-evolution-soccer-2010",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fifa-11",
+      "name": "FIFA 11",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0156a705-5dd0-722b-8343-96c5caddf84a%2F0156a705-5dd0-73dc-8690-ad9bb664a89c%2Ffifa-11.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "FIFA 11 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/fifa-11",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fifa-16",
+      "name": "FIFA 16",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F018ed746-9170-7e11-9f46-f4c5b4daa408%2F018ed746-9170-7849-bd17-4a89491c570c%2Ffifa-16.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "FIFA 16 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/fifa-16",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fifa-08",
+      "name": "FIFA 08",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://img.utdstc.com/icon/be5/ecc/be5ecc73083a5e46168c6f7af7fbbda9ed4169a0ca68a1f33a6549277703d3c5:200",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "FIFA 08 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://fifa08.ar.uptodown.com/windows",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fifa-09",
+      "name": "FIFA 09",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://img.utdstc.com/icon/042/7a0/0427a0e929e1cb508fcd4c850408b15714f195eeec9687c12db8db21af96e618:200",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "FIFA 09 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://fifa-09.ar.uptodown.com/windows",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fifa-07",
+      "name": "FIFA 07",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzrx29RLsNO8biEoJ9ndO9ClY22Cn0Cu-z1icDolm0BYSMqOL4mAMeW6gCIkr6WyLA9mS0pv203XOjAsHWViFnSdS9sR11Iv_0j9T8WwYq&s=10",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "FIFA 07 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.downloadcomputergames.net/2021/08/download-fifa-2007.html",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fifa-10",
+      "name": "FIFA 10",
+      "category": "Sports",
+      "icon": "⚽",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0155c46e-4950-74af-8566-1414b9a35f09%2F0155c46e-4950-718b-bec4-0072e097b9db%2Ffifa-10.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "FIFA 10 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/fifa-10",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "happy-wheels",
+      "name": "Happy Wheels",
+      "category": "Intelligence",
+      "icon": "🧠",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a0ca9a-29c0-776b-a3c5-00f504a5931e%2F01a0ca9a-29c0-7d8f-95cf-ca03c2806b35%2Fhappy-wheels.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Happy Wheels for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/happy-wheels",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "surviving-mars",
+      "name": "Surviving Mars",
+      "category": "Intelligence",
+      "icon": "🧠",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01622eab-5090-771d-aca3-13a5b1a2c669%2F01622eab-5090-7933-b45f-367d16f887e7%2Fsurviving-mars.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Surviving Mars for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/surviving-mars",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "baba-is-you",
+      "name": "Baba Is You",
+      "category": "Intelligence",
+      "icon": "🧠",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F016ef935-30b8-757c-915b-2159683a553c%2F016ef935-30b8-72ef-abc6-c5642c8da3bc%2Fbaba-is-you.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Baba Is You for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/baba-is-you",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "pure-pool-snooker-pack",
+      "name": "Pure Pool Snooker Pack",
+      "category": "Intelligence",
+      "icon": "🧠",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F015231c7-e168-7c7b-9449-dde528ca83ee%2F015231c7-e168-7638-8d98-5944add55d00%2Fpure-pool-snooker-pack.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Pure Pool Snooker Pack for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/pure-pool-snooker-pack",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "stronghold-3",
+      "name": "Stronghold 3",
+      "category": "Intelligence",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01570dfb-5288-7cb4-a799-718e6466ecf4%2F01570dfb-5288-7d19-bb6b-da8f88044ed4%2Fstronghold-3.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Stronghold 3 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/stronghold-3",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "the-legend-of-zelda-ocarina-of-time-2026",
+      "name": "The Legend of Zelda: Ocarina of Time (2026)",
+      "category": "Adventure",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a1c51a-ae3e-77a0-a01e-6fcdd7c15533%2F01a1c51c-3a2d-7af7-8a05-5275a0d75dc8%2Fthe-legend-of-zelda-ocarina-of-time-remake-tag-page-cover-art-1.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "The Legend of Zelda: Ocarina of Time (2026) for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/the-legend-of-zelda-ocarina-of-time-2026",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "the-survivalists",
+      "name": "The Survivalists",
+      "category": "Adventure",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F65b7f5db-1ffc-46ab-8d92-5f5e0f928dbc%2F01a1d686-247e-77c0-b0a4-a8a58fee728c%2Flibrary_600x900_2x.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "The Survivalists for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/the-survivalists",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "onimusha-way-of-the-sword",
+      "name": "Onimusha: Way of the Sword",
+      "category": "Adventure",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F1ccdabc4-967d-4395-a4eb-49b6e52a9a0e%2F01a1e154-ba0c-72b7-8fdf-1d65ed256c63%2Flibrary_capsule_2x.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Onimusha: Way of the Sword for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/onimusha-way-of-the-sword",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "tomb-raider-anniversary",
+      "name": "Tomb Raider: Anniversary",
+      "category": "Adventure",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a1323e-cd38-7842-a926-0bfccc195f09%2F01a1323e-cd38-7f97-9eb9-8ec0b53f3f9d%2Ftomb-raider-anniversary.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Tomb Raider: Anniversary for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/tomb-raider-anniversary",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "elden-ring-deluxe-edition",
+      "name": "Elden Ring: Deluxe Edition",
+      "category": "Adventure",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a11873-d1f0-72c8-883c-d22314b4af8b%2F01a11873-d1f0-73dd-8138-b62d14e3eb86%2Felden-ring-deluxe-edition.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Elden Ring: Deluxe Edition for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/elden-ring-deluxe-edition",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "dirt-3",
+      "name": "DiRT 3",
+      "category": "Racing",
+      "icon": "🏎️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0153b320-af28-7049-8521-eb75144c2300%2F0153b320-af28-7fc5-b2aa-bc20d629890b%2Fdirt-3.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "DiRT 3 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/dirt-3",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "fast-furious-crossroads",
+      "name": "Fast & Furious Crossroads",
+      "category": "Racing",
+      "icon": "🏎️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0173cd2c-9d80-7daa-af64-92e201cf3ce4%2F0173cd2c-9d80-7319-ad76-e5a365b4c130%2Ffast-and-furious-crossroads.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Fast & Furious Crossroads for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/fast-and-furious-crossroads",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "assetto-corsa",
+      "name": "Assetto Corsa",
+      "category": "Racing",
+      "icon": "🏎️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F017a574e-5fc0-789b-9208-7ad7c70a40b1%2F017a574e-5fc0-73d4-935c-430ed632cd8c%2Fassetto-corsa.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Assetto Corsa for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/assetto-corsa",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "dirt-rally-2-0",
+      "name": "DiRT Rally 2.0",
+      "category": "Racing",
+      "icon": "🏎️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F016e30c4-b0b8-708c-85b0-299e41de4a33%2F016e30c4-b0b8-7c45-87d1-48459fab62a8%2Fdirt-rally-20.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "DiRT Rally 2.0 for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/dirt-rally-20",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "drift-zone",
+      "name": "Drift Zone",
+      "category": "Racing",
+      "icon": "🏎️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F0161f607-f888-73cf-b49e-e7637ef4d056%2F0161f607-f888-7cf9-a713-de9295c32fac%2Fdrift-zone.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Drift Zone for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/drift-zone",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "deadly-days-roadtrip",
+      "name": "Deadly Days: Roadtrip",
+      "category": "Action",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a1c4e9-e6da-7c46-a1be-ee7768f80d3f%2F01a1c4e9-fbd9-7e39-a7d2-79f29b0cfc93%2FDeadly_Days_Roadtrip_mainImage.jpeg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Deadly Days: Roadtrip for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/deadly-days-roadtrip",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "batman-arkham-origins-complete-edition",
+      "name": "Batman: Arkham Origins Complete Edition",
+      "category": "Action",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a18754-6af8-7076-97fe-25f22bd9b1e2%2F01a18754-6af8-7756-9d2c-81f8222474d3%2Fbatman-arkham-origins-complete-edition.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Batman: Arkham Origins Complete Edition for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/batman-arkham-origins-complete-edition",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "bloodborne-game-of-the-year-edition",
+      "name": "Bloodborne: Game of the Year Edition",
+      "category": "Action",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a1a0d5-386f-7c70-90dd-a1fd2fae1f17%2F01a1a0db-25fb-7109-b342-79210de0f82d%2FMV5BYjNlYzA4ZjItYmYyZS00YjU1LThkMzUtYzUxYTExM2EwYTZiXkEyXkFqcGc%2540._V1_.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Bloodborne: Game of the Year Edition for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/bloodborne-game-of-the-year-edition",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "megabonk",
+      "name": "Megabonk",
+      "category": "Action",
+      "icon": "⚔️",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F01a19b56-8dcf-7939-9452-a15e073d3737%2F01a19b57-0d60-7b18-9c31-10492defc435%2Fmegabonk.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Megabonk for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/megabonk",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "the-hell-in-vietnam",
+      "name": "The Hell in Vietnam",
+      "category": "Shooter",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F1317e1d3-75bf-4a30-9b55-bb18703072a2%2F01a1cd12-7a60-7d41-925b-d2868611d42c%2Fefab6a8af433161b969dbca11c62f2035daaea1f10e5d7ada330750e73c55ead_glx_vertical_cover.webp&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "The Hell in Vietnam for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/the-hell-in-vietnam",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "halo-infinite",
+      "name": "Halo Infinite",
+      "category": "Shooter",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F017d9ec5-30d8-7b08-a03c-7504c3e2c1df%2F017d9ec5-30d8-7bc1-ae90-67331a83aa99%2Fhalo-infinite.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Halo Infinite for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/halo-infinite",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "doom-eternal-the-ancient-gods",
+      "name": "DOOM Eternal: The Ancient Gods",
+      "category": "Shooter",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F017c736b-99a0-7ded-ace0-07f42282c14f%2F017c736b-99a0-7528-9a5e-7916e3c053c5%2Fdoom-eternal-the-ancient-gods.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "DOOM Eternal: The Ancient Gods for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/doom-eternal-the-ancient-gods",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "unreal-tournament",
+      "name": "Unreal Tournament",
+      "category": "Shooter",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F017b2a24-4040-7a3c-beac-38d9db1ec7bd%2F017b2a24-4040-7c7c-9ac2-fb398bff75dd%2Funreal-tournament.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Unreal Tournament for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/unreal-tournament",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
+    },
+    {
+      "id": "freeman-guerrilla-warfare",
+      "name": "Freeman: Guerrilla Warfare",
+      "category": "Shooter",
+      "icon": "🧭",
+      "cover": "https://www.wifi4games.com/_next/image?url=%2Ffiles%2Fgame-cover%2F016219ec-ef88-74a4-bb19-0b7c13c6d8ef%2F016219ec-ef88-77fd-91c2-819d878861dc%2Ffreeman-guerrilla-warfare.jpg&w=384&q=75",
+      "platform": "PC (Windows)",
+      "size": "Not specified",
+      "description": "Freeman: Guerrilla Warfare for PC. Game details and system requirements have not been provided.",
+      "popular": 0,
+      "downloadUrl": "https://www.wifi4games.com/games/freeman-guerrilla-warfare",
+      "requirements": {
+        "minimum": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        },
+        "recommended": {
+          "os": "Not specified",
+          "cpu": "Not specified",
+          "ram": "Not specified",
+          "gpu": "Not specified",
+          "storage": "Not specified"
+        }
+      }
     }
   ]
 }
